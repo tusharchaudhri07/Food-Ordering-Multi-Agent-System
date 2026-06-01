@@ -1,0 +1,55 @@
+[
+  {"name":"Margherita Pizza","category":"Pizza","type":"Veg","price":250},
+  {"name":"Farmhouse Pizza","category":"Pizza","type":"Veg","price":320},
+  {"name":"Paneer Tikka Pizza","category":"Pizza","type":"Veg","price":350},
+  {"name":"Veg Supreme Pizza","category":"Pizza","type":"Veg","price":400},
+  {"name":"Cheese Burst Pizza","category":"Pizza","type":"Veg","price":450},
+  {"name":"Chicken Dominator Pizza","category":"Pizza","type":"Non-Veg","price":550},
+
+  {"name":"Veg Burger","category":"Burger","type":"Veg","price":120},
+  {"name":"Paneer Burger","category":"Burger","type":"Veg","price":180},
+  {"name":"Aloo Tikki Burger","category":"Burger","type":"Veg","price":100},
+  {"name":"Chicken Burger","category":"Burger","type":"Non-Veg","price":220},
+  {"name":"Double Chicken Burger","category":"Burger","type":"Non-Veg","price":320},
+
+  {"name":"Paneer Wrap","category":"Wrap","type":"Veg","price":180},
+  {"name":"Veggie Wrap","category":"Wrap","type":"Veg","price":160},
+  {"name":"Chicken Wrap","category":"Wrap","type":"Non-Veg","price":240},
+  {"name":"Spicy Chicken Wrap","category":"Wrap","type":"Non-Veg","price":280},
+
+  {"name":"White Sauce Pasta","category":"Pasta","type":"Veg","price":220},
+  {"name":"Red Sauce Pasta","category":"Pasta","type":"Veg","price":210},
+  {"name":"Cheesy Pasta","category":"Pasta","type":"Veg","price":280},
+  {"name":"Chicken Alfredo Pasta","category":"Pasta","type":"Non-Veg","price":350},
+
+  {"name":"Veg Biryani","category":"Biryani","type":"Veg","price":250},
+  {"name":"Paneer Biryani","category":"Biryani","type":"Veg","price":320},
+  {"name":"Chicken Biryani","category":"Biryani","type":"Non-Veg","price":380},
+  {"name":"Mutton Biryani","category":"Biryani","type":"Non-Veg","price":520},
+
+  {"name":"Masala Dosa","category":"South Indian","type":"Veg","price":120},
+  {"name":"Mysore Dosa","category":"South Indian","type":"Veg","price":140},
+  {"name":"Idli Sambar","category":"South Indian","type":"Veg","price":90},
+  {"name":"Vada Sambar","category":"South Indian","type":"Veg","price":100},
+
+  {"name":"Veg Fried Rice","category":"Chinese","type":"Veg","price":180},
+  {"name":"Paneer Fried Rice","category":"Chinese","type":"Veg","price":240},
+  {"name":"Chicken Fried Rice","category":"Chinese","type":"Non-Veg","price":280},
+  {"name":"Hakka Noodles","category":"Chinese","type":"Veg","price":190},
+  {"name":"Chicken Noodles","category":"Chinese","type":"Non-Veg","price":290},
+
+  {"name":"French Fries","category":"Snacks","type":"Veg","price":120},
+  {"name":"Peri Peri Fries","category":"Snacks","type":"Veg","price":150},
+  {"name":"Garlic Bread","category":"Snacks","type":"Veg","price":130},
+  {"name":"Cheese Garlic Bread","category":"Snacks","type":"Veg","price":180},
+
+  {"name":"Chocolate Brownie","category":"Dessert","type":"Veg","price":140},
+  {"name":"Ice Cream Sundae","category":"Dessert","type":"Veg","price":180},
+  {"name":"Chocolate Lava Cake","category":"Dessert","type":"Veg","price":160},
+
+  {"name":"Coca Cola","category":"Beverage","type":"Veg","price":50},
+  {"name":"Pepsi","category":"Beverage","type":"Veg","price":50},
+  {"name":"Cold Coffee","category":"Beverage","type":"Veg","price":120},
+  {"name":"Mango Shake","category":"Beverage","type":"Veg","price":140},
+  {"name":"Fresh Lime Soda","category":"Beverage","type":"Veg","price":80}
+]
